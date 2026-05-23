@@ -5,7 +5,7 @@ const PHONES = ["+53 5299 3261", "+53 5204 5375"];
 const WHATSAPP_NUMBER = "5352993261"; // +53 5299 3261 — sin signos para wa.me
 const WHATSAPP_MSG = encodeURIComponent("¡Hola BAR P&P! Quisiera reservar una mesa.");
 const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${WHATSAPP_MSG}`;
-const MAPS_EMBED = "https://www.google.com/maps?q=Calle+Real+Casilda+Trinidad+Cuba&output=embed";
+const MAPS_EMBED = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3705.521932973282!2d-79.99175557543961!3d21.760051959372113!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f2ae4bc096a6755%3A0x2702577b3bd56df1!2sCasilda%2C%20Cuba!5e0!3m2!1ses!2sve!4v1779564751722!5m2!1ses!2sve";
 const HERO_BG = "https://customer-assets.emergentagent.com/job_9b70cb73-5a74-447f-aa31-4847c2e470d7/artifacts/i082ugb1_07.jpg";
 
 const SERVICES = [
@@ -140,7 +140,7 @@ const Hero = () => (
 
       <div className="mt-12 grid md:grid-cols-3 gap-10 md:gap-16 max-w-5xl reveal" style={{ animationDelay: "0.45s" }}>
         <p data-testid="hero-description" className="text-white/65 text-base md:text-lg leading-relaxed font-sans-body md:col-span-2">
-          Desde 2018, BAR P&amp;P es el punto de encuentro de Casilda. Tragos bien hechos, tapas honestas,
+          Desde 2026, BAR P&amp;P es el punto de encuentro de Casilda. Tragos bien hechos, tapas honestas,
           billar, fútbol en pantalla grande y la mejor compañía. Abierto todos los días desde las 6:00 PM.
         </p>
 
@@ -274,7 +274,7 @@ const Gallery = () => (
             <img
               src={g.url}
               alt={g.alt}
-              className="w-full h-full object-cover"
+              className="w-full h-full object-contain"
               loading="lazy"
             />
             <figcaption className="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/80 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-500">
@@ -349,14 +349,6 @@ const Visit = () => (
             referrerPolicy="no-referrer-when-downgrade"
             allowFullScreen
           />
-          <div className="absolute top-0 inset-x-0 p-6 flex items-start justify-between bg-gradient-to-b from-[#0A0A0B]/90 to-transparent pointer-events-none">
-            <span className="text-[10px] tracking-[0.4em] uppercase text-[#D4AF37] font-sans-body">
-              Encontranos aquí
-            </span>
-            <span className="text-[10px] tracking-[0.4em] uppercase text-white/60 font-sans-body">
-              Est. 2018
-            </span>
-          </div>
           <a
             href="https://www.google.com/maps/search/?api=1&query=Calle+Real+Casilda+Trinidad+Cuba"
             target="_blank"
@@ -416,7 +408,7 @@ const Footer = () => (
               <Instagram className="w-4 h-4" strokeWidth={1.5} />
               Instagram
             </a>
-            <a href="#" data-testid="social-facebook" className="inline-flex items-center gap-3 text-white hover:text-[#D4AF37] transition-colors font-sans-body text-sm">
+            <a href="https://www.facebook.com/profile.php?id=61574706694832" data-testid="social-facebook" className="inline-flex items-center gap-3 text-white hover:text-[#D4AF37] transition-colors font-sans-body text-sm">
               <Facebook className="w-4 h-4" strokeWidth={1.5} />
               Facebook
             </a>
@@ -429,7 +421,7 @@ const Footer = () => (
           <span className="font-serif-display text-3xl tracking-tight text-white">
             BAR <span className="text-[#D4AF37]">P&amp;P</span>
           </span>
-          <span className="text-[10px] tracking-[0.3em] uppercase text-white/40 font-sans-body">Est. 2018 · Casilda</span>
+          <span className="text-[10px] tracking-[0.3em] uppercase text-white/40 font-sans-body">Est. 2026 · Casilda</span>
         </div>
         <p className="text-white/40 text-xs font-sans-body tracking-wide">
           © {new Date().getFullYear()} BAR P&amp;P Casilda. Todos los derechos reservados.
