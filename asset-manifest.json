@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/bar-pnp-casilda/static/css/main.1264ec2c.css",
+    "main.js": "/bar-pnp-casilda/static/js/main.8b681771.js",
+    "index.html": "/bar-pnp-casilda/index.html",
+    "main.1264ec2c.css.map": "/bar-pnp-casilda/static/css/main.1264ec2c.css.map",
+    "main.8b681771.js.map": "/bar-pnp-casilda/static/js/main.8b681771.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1264ec2c.css",
+    "static/js/main.8b681771.js"
+  ]
+}
